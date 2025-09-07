@@ -1,73 +1,43 @@
-# Welcome to your Lovable project
+# AgriBot
 
-## Project info
+AgriBot is an AI-driven decision support system designed to help farmers make smarter and more sustainable agricultural choices. It combines real-time soil analysis, weather forecasting, crop recommendation models, and market insights to provide actionable guidance in a simple, multilingual interface.
 
-**URL**: https://lovable.dev/projects/76569f7b-3843-4004-8b04-da595a9edc89
+---
 
-## How can I edit this code?
+## Features
 
-There are several ways of editing your application.
+- **Soil Analysis**  
+  Integrates with satellite data or IoT sensors to estimate soil properties such as pH, moisture, and nutrient content.
 
-**Use Lovable**
+- **Weather Forecasting**  
+  Retrieves localized short-term and long-term weather data to help farmers plan irrigation and crop cycles.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/76569f7b-3843-4004-8b04-da595a9edc89) and start prompting.
+- **Crop Recommendation Engine**  
+  Machine learning model suggests the most suitable crops based on soil, weather, crop rotation history, and market demand.
 
-Changes made via Lovable will be committed automatically to this repo.
+- **Market Insights**  
+  Scrapes or connects to agricultural market APIs to provide farmers with current price trends and demand forecasts.
 
-**Use your preferred IDE**
+- **Multilingual Support**  
+  Farmers can interact in their local language through text, voice, or chat interfaces.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- **Offline Access**  
+  Mobile-friendly design with offline support in low-connectivity regions.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## Tech Stack
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+- **Frontend**: React + TypeScript  
+- **Backend**: Express (Node.js)  
+- **AI/ML**: Hugging Face models and optional custom training  
+- **Database**: MongoDB (or any preferred database)  
+- **APIs**:  
+  - Weather data (OpenWeatherMap or alternatives)  
+  - Soil and satellite data (SoilGrids, Bhuvan APIs, or Agromonitoring alternatives)  
+  - Market data from agri-market websites/APIs  
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+---
 
-# Step 3: Install the necessary dependencies.
-npm i
+## Project Structure
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/76569f7b-3843-4004-8b04-da595a9edc89) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
